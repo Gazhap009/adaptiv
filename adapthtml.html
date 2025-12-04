@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Settings – Gazhap Gallemov</title>
+  <link rel="stylesheet" href="adaptcss.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h2>Welcome, Gazhap</h2>
+      <span class="date">Tue, 07 January 2025</span>
+    </div>
+
+    <div class="profile-card">
+
+      <div class="profile-top">
+        <img src="gazhap.jpg" class="avatar" alt="Profile Photo">
+
+        <div class="info">
+          <h3>Gazhap Gallemov</h3>
+          <p class="email">gazhap@gmail.com</p>
+        </div>
+
+        <button class="edit-btn" id="editBtn">Edit</button>
+      </div>
+
+      <form id="form">
+
+        <div class="grid">
+
+          <div class="field">
+            <label>Full Name</label>
+            <input type="text" value="Gazhap Gallemov" disabled>
+          </div>
+
+          <div class="field">
+            <label>Nick Name</label>
+            <input type="text" value="Gazho" disabled>
+          </div>
+
+          <div class="field">
+            <label>Gender</label>
+            <select disabled>
+              <option>Male</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Country</label>
+            <select disabled>
+              <option>Qazaqstan</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Language</label>
+            <select disabled>
+              <option>Kazakhstan</option>
+              <option>Uzbekistan</option>
+              <option>Russia</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Time Zone</label>
+            <select disabled>
+              <option>UTC +5</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="email-section">
+          <h4>My Email Address</h4>
+
+          <div class="email-box">
+            <span class="circle"></span>
+            <div>
+              <p class="email-main">gazhap@gmail.com</p>
+              <p class="date-small">1 month ago</p>
+            </div>
+          </div>
+
+          <button class="add-btn">+ Add Email Address</button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+<script>
+  const editBtn = document.getElementById("editBtn");
+  const inputs = document.querySelectorAll("input, select");
+
+  editBtn.addEventListener("click", () => {
+    const disabled = inputs[0].disabled;
+
+    inputs.forEach(i => i.disabled = !disabled);
+
+    editBtn.textContent = disabled ? "Save" : "Edit";
+  });
+</script>
+
+</body>
+</html>

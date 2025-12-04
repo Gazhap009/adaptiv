@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  background: linear-gradient(to bottom right, #dfe8ff, #ffe5c9);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.header .date {
+  font-size: 14px;
+  color: #777;
+}
+
+.profile-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.info .email {
+  color: #777;
+  margin-top: 5px;
+}
+
+.edit-btn {
+  margin-left: auto;
+  padding: 10px 20px;
+  background: #4a8bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.field label {
+  font-size: 15px;
+  color: #444;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+}
+
+.email-section {
+  margin-top: 30px;
+}
+
+.email-box {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.circle {
+  width: 25px;
+  height: 25px;
+  background: #4a8bff;
+  border-radius: 50%;
+}
+
+.email-main {
+  margin: 0;
+  font-size: 16px;
+}
+
+.date-small {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+}
+
+.add-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #e5efff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
